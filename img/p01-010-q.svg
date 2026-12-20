@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 150 260 210" width="260" height="210" fill="none" stroke="#111" stroke-width="1.1" font-family="Times New Roman, serif" font-size="11"><style>/*halo*/text{paint-order:stroke;stroke:#fff;stroke-width:.24em;stroke-linejoin:round}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="#111" stroke="none"/></marker></defs>
+<rect x="55" y="150" width="260" height="210" fill="#fff" stroke="none"/>
+<path d="M208 160L170 358M208 160L245 358"/>
+<path d="M208 205V358" stroke-dasharray="4 3"/>
+<path d="M175 226L196 218H220L250 226Z"/>
+<path d="M150 272L185 262H232L272 272Z"/>
+<path d="M160 323L190 316H228L260 323Z"/><path d="M163 327H257"/>
+<path d="M208 229H245" marker-end="url(#a)"/><path d="M208 285H270" marker-end="url(#a)"/><path d="M208 335H245" marker-end="url(#a)"/>
+<path d="M88 215V323"/><path d="M80 215H96"/><path d="M80 323H96"/>
+<path d="M78 215H100M78 272H100M78 323H100"/>
+<g fill="#111" stroke="none" font-size="12"><text x="170" y="216" text-anchor="end">AØ</text><text x="146" y="276" text-anchor="end">BØ</text><text x="152" y="328" text-anchor="end">CØ</text>
+<text x="240" y="244">6700</text><text x="243" y="300">8300</text><text x="237" y="350">7300</text>
+<text x="62" y="247">8600</text><text x="62" y="302">7700</text>
+<text x="75" y="190" font-family="Malgun Gothic, sans-serif" font-size="10">단위:mm</text></g>
+</svg>

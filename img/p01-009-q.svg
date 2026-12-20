@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="95 198 465 237" width="465" height="237" fill="none" stroke="#111" stroke-width="1.2" font-family="Times New Roman, serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="#111" stroke="none"/></marker></defs>
+<rect x="95" y="198" width="465" height="237" fill="#fff" stroke="none"/>
+<path d="M259 204L227 407M259 204L296 407"/>
+<path d="M260 250V407" stroke-dasharray="4 3"/>
+<path d="M220 260L250 251H270L297 260Z"/>
+<path d="M210 318.5L242.5 310H277.5L310 318.5Z"/>
+<path d="M200 370L234 360H287L322 370Z"/>
+<g fill="#111" stroke="none"><text x="217" y="265" text-anchor="end">AØ</text><text x="207" y="323" text-anchor="end">BØ</text><text x="198" y="375" text-anchor="end">CØ</text>
+<text x="299" y="288">6700</text><text x="300" y="346">7300</text><text x="300" y="399">8300</text>
+<text x="117" y="296" text-anchor="middle">8600</text><text x="117" y="348" text-anchor="middle">7700</text>
+<text x="130" y="236" font-family="Malgun Gothic, sans-serif" font-size="11">단위:mm</text>
+<text x="250" y="428" text-anchor="middle" font-family="Malgun Gothic, sans-serif">[그림1]</text><text x="502" y="428" text-anchor="middle" font-family="Malgun Gothic, sans-serif">[그림2]</text>
+<text x="502" y="257" text-anchor="middle">500[mm]</text></g>
+<path d="M260 272.5H293" marker-end="url(#a)"/><path d="M260 330H308" marker-end="url(#a)"/><path d="M260 379H320" marker-end="url(#a)"/>
+<path d="M148.5 261V371"/><path d="M140.5 261H156.5"/><path d="M140.5 320H156.5"/><path d="M140.5 371H156.5"/>
+
+<path d="M137.5 261H162.5M137.5 320H162.5M137.5 371H162.5"/>
+<path d="M467.5 257V275M536.5 257V275"/>
+<path d="M467.5 262.5H536.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M472.5 286.5H531.5M472.5 357.5H531.5M467.5 291.5V352.5M536.5 291.5V352.5" stroke-dasharray="4 3"/>
+<circle cx="467.5" cy="286.5" r="5"/><circle cx="536.5" cy="286.5" r="5"/><circle cx="467.5" cy="357.5" r="5"/><circle cx="536.5" cy="357.5" r="5"/>
+</svg>
